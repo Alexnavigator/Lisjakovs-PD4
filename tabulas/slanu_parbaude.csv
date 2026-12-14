@@ -1,0 +1,18 @@
+﻿slānis,avots,CRS_ievade,objekti,ģeom_tips,nederīgas_labotas,lauki,GeoJSON_MB
+PD1__Petama_teritorija,Lisjakovs_PD1.gdb/Petama_teritorija,EPSG:3059,1,MultiPolygon,0,"NOSAUKUMS, Platiba_km2",0.04
+PD1__Pagasti,Lisjakovs_PD1.gdb/ATU_Pagasti,EPSG:3059,3,MultiPolygon,0,"NOSAUKUMS, KODS",0.1
+PD1__Pilsetas,Lisjakovs_PD1.gdb/ATU_Pilsetas,EPSG:3059,3,MultiPolygon,0,"NOSAUKUMS, KODS",0.02
+PD1__Ciemi,Lisjakovs_PD1.gdb/ATU_Ciemi,EPSG:3059,22,MultiPolygon,0,"NOSAUKUMS, KODS",0.11
+PD1__Mezi_LGIA,Lisjakovs_PD1.gdb/Mezi,EPSG:3059,894,MultiPolygon,2,"VEIDS, KATEGORIJA",1.79
+PD1__Lauksaimniecibas_teritorijas_LGIA,Lisjakovs_PD1.gdb/Lauksaimniecibas_teritorijas,EPSG:3059,269,"MultiPolygon,Polygon",2,,1.33
+PD1__Udens_teritorijas_LGIA,Lisjakovs_PD1.gdb/Udens_teritorijas,EPSG:3059,154,MultiPolygon,0,VEIDS,0.28
+PD1__Apdzivotu_vietu_teritorijas_LGIA,Lisjakovs_PD1.gdb/Apdzivotu_vietu_teritorijas,EPSG:3059,261,MultiPolygon,0,VEIDS,0.13
+PD1__Ekas_LGIA,Lisjakovs_PD1.gdb/T50_ekaspol,EPSG:3059,386,MultiPolygon,0,VEIDS,0.1
+PD1__Kadastra_grupas_VZD,Lisjakovs_PD1.gdb/KKCadastralGroup,EPSG:3059,37,MultiPolygon,0,CODE,0.31
+PD1__Zemes_vienibas_VZD,Lisjakovs_PD1.gdb/KKParcel,EPSG:3059,20460,MultiPolygon,0,"CODE, LietMerkis, ParcelArea, ParcelStatusKindName, Expl_Forest, Expl_AgricultTotal, SurveyDate",10.33
+PD1__Buves_VZD,Lisjakovs_PD1.gdb/KKBuilding,EPSG:3059,23145,MultiPolygon,0,CODE,5.85
+Analize__Buferzonas,Lisjakovs_PD4_analize.gdb/Buferzonas,EPSG:3059,5,MultiPolygon,0,"ZONA, Platiba_km2",1.01
+Analize__Apbuve_uz_lauku_meza_zemes,Lisjakovs_PD4_analize.gdb/Apbuve_uz_lauku_meza_zemes,EPSG:3059,6038,MultiPolygon,0,"CODE, LietMerkis, LIETOJUMS, Platiba_ha",1.97
+Analize__Buvju_karstie_punkti,Lisjakovs_PD4_analize.gdb/Buves_karstie_punkti,EPSG:3059,1777,MultiPolygon,0,"SOURCE_ID, Point_Count, GiZScore, GiPValue, Gi_Bin",0.52
+OSM__Celi,OSM_Kekava.gpkg/OSM_celi,EPSG:3059,2007,MultiLineString,0,"highway, name, ref",0.71
+OSM__Objekti,OSM_Kekava.gpkg/OSM_objekti,EPSG:3059,272,Point,0,"tips, name",0.04
